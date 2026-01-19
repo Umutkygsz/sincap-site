@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tatlı Sincap 🐿️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #c9e4c5, #f7f3d7);
+      font-family: "Comic Sans MS", "Trebuchet MS", cursive;
+    }
+
+    .card {
+      background: white;
+      padding: 30px 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      text-align: center;
+      max-width: 320px;
+    }
+
+    .squirrel {
+      font-size: 90px;
+      margin-bottom: 10px;
+      animation: bounce 2s infinite;
+    }
+
+    h1 {
+      margin: 10px 0;
+      color: #6b4f2c;
+    }
+
+    p {
+      font-size: 20px;
+      color: #8a5a2b;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="squirrel">🐿️</div>
+    <h1>Merhaba!</h1>
+    <p>Sincap diyor ki:</p>
+    <p><strong>“Seni seviyorum 💖”</strong></p>
+  </div>
+  <script>
+    const squirrel = document.querySelector('.squirrel');
+
+    squirrel.addEventListener('click', () => {
+      alert('🐿️ Sincap diyor ki: Seni çok seviyorum! 💖');
+    });
+  </script>
+</body>
+</html>
